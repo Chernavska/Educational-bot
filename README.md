@@ -12,7 +12,5 @@ This application is designed to assist children with dyslexia in their learning 
 ## Getting Started
 
 To get started with this application, follow these steps:
+You can find the source code at [this repository](https://github.com/Chernavska/Educational-bot/tree/main).
 
-1. **Clone the repository**:
-   ```bash
-   git clone <repository-url>
